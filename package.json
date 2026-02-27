@@ -1,0 +1,16 @@
+{
+  "name": "sistema-a-ai",
+  "version": "1.0.0",
+  "description": "Sistema com integração de IA",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["ai", "sistema", "node"],
+  "author": "",
+  "license": "ISC"
+}
